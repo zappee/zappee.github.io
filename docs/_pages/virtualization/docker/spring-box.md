@@ -1163,7 +1163,7 @@ _Running this script without parameters displays all supported commands._
 _For example, run `./sb.sh y` to remove all Docker volumes, or `./sb.sh wxy` to remove all Remal Docker containers, images, and volumes._
 
 ### 20) Running the Spring Boot Demo
-[Link to the source code](https://github.com/zappee/spring-box/tree/65-update-readme/projects){: .src-link target="_blank" rel="noopener" }.
+[Link to the source code](https://github.com/zappee/spring-box/tree/main/projects){: .src-link target="_blank" rel="noopener" }
 
 The Spring Box Demo is a collection of REST services that demonstrates:
 * RREST endpoint registration with the service registry
