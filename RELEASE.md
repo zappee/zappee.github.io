@@ -2,7 +2,7 @@
 
 All notable changes to this project are documented in this file.
 
-## [0.3.0] - dd/mm/2027
+## [0.3.0] - 29/11/2026
 
 ### Changed
 * **`Home` section:** Complete.
