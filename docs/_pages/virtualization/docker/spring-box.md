@@ -1019,7 +1019,7 @@ In Spring Box, Grafana acts as the visual monitoring layer, giving you instant i
       Your browser does not support the video tag.
     </video>
 
-    All network traffic behind these charts comes from the [traffic generator script](https://github.com/zappee/spring-box/blob/65-update-readme/projects/bin/traffic-generator.sh){: .src-link target="_blank" rel="noopener" },
+    All network traffic behind these charts comes from the [traffic generator script](https://github.com/zappee/spring-box/blob/65-update-readme/projects/bin/traffic-generator.sh){: .src-link target="_blank" rel="noopener" }.
     For details on setting up the underlying Docker environment, see [Running the Spring Boot Demo](#20-running-the-spring-boot-demo).
 
 Here is a typical Docker Compose configuration:
