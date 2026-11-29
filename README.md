@@ -30,11 +30,11 @@ Page configuration:
   * What are you creating: `Open-Source Contributor`
   * About me:
    ```bash
-   👋 Hey there! I’m Arnold, an independent Software Engineer 💻
+   👋 Hey there! I’m Arnold, an independent software engineer.
 
-   If the projects I share on my website and GitHub have helped you out or inspired your work, consider buying me a coffee! ☕🚀
+   If the projects I share on my website and GitHub have helped you out or inspired your work, consider buying me a coffee! 🚀
 
-   Your support fuels late-night coding, new AI experiments, and more clear, actionable articles for the developer community. Thanks for stopping by! 🙌✨
+   Help keep one of the last human software engineers caffeinated! 😄🤖🔋
    ```
 
 ### 3) 🤝 Contributing
