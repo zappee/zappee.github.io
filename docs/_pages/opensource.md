@@ -10,7 +10,7 @@ sidebar:
 
 ## 🐧 Welcome to my Open Source projects hub
 
-<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
+{% include buy-me-a-coffee-button.md %}
 
 ![GitHub User's stars](https://img.shields.io/github/stars/zappee?style=for-the-badge&label=github%20stars)
 
