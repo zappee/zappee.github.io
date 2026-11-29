@@ -11,13 +11,14 @@ sidebar:
 
 ## 🐧 FIPS Checker
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/fips-checker?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/fips-checker)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/fips-checker)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/fips-checker)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/fips-checker/) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/fips-checker?style=flat)
+{% include buy-me-a-coffee-button.md %}
 
 ### 1) Overview
 
