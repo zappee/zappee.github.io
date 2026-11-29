@@ -10,9 +10,9 @@ sidebar:
 
 ## 🐧 Welcome to my Open Source projects hub
 
-{% include buy-me-a-coffee-button.md %}
-
 ![GitHub User's stars](https://img.shields.io/github/stars/zappee?style=for-the-badge&label=github%20stars)
+
+{% include buy-me-a-coffee-button.md %}
 
 This space serves as the central directory for my open-source software projects and technical experiments. Here, you will find comprehensive setup guides, architectural overviews, and API references for the tools I actively maintain on GitHub.
 

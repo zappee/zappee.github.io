@@ -10,9 +10,9 @@ sidebar:
 
 ## ☁️ Virtualization & Runtime Environments
 
-{% include buy-me-a-coffee-button.md %}
-
 ![GitHub User's stars](https://img.shields.io/github/stars/zappee?style=for-the-badge&label=github%20stars)
+
+{% include buy-me-a-coffee-button.md %}
 
 Welcome to the virtualization hub of **Remal Software**.
 This section acts as a central repository for pre-configured runtime environments, and containerization toolkits designed to simplify modern software engineering workflows.
