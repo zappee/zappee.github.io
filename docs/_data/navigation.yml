@@ -32,10 +32,9 @@ opensource_sidebar:
 
     # (3.1) OPEN SOURCE > AUTOMATION TOOLS
       - title: "<span class='sidebar-label'>Automation Tools</span>"
-        url: ""
 
-      - title: "<span class='sidebar-bullet'>File Backup-Restore</span>"
-        url: /opensource/automation/file-backup-and-restore/
+      - title: "<span class='sidebar-bullet'>Backup & Restore Tool</span>"
+        url: /opensource/automation/backup-and-restore-tool/
 
       - title: "<span class='sidebar-bullet'>Shrinkit</span>"
         url: /opensource/automation/shrinkit/
@@ -45,7 +44,6 @@ opensource_sidebar:
 
     # (3.2) OPEN SOURCE > SOFTWARE TOOLS
       - title: "<span class='sidebar-label'>Software Tools</span>"
-        url: ""
 
       - title: "<span class='sidebar-bullet'>FIPS Checker</span>"
         url: /opensource/software/fips-checker/
@@ -61,13 +59,12 @@ opensource_sidebar:
 
     #(3.3)  OPEN SOURCE > RESEARCH AND DEVELOPMENT
       - title: "<span class='sidebar-label'>Research and Development</span>"
-        url: ""
 
       - title: "<span class='sidebar-bullet'>Spiral</span>"
-        url: /opensource/r-and-d/spiral/
+        url: /opensource/research-and-dev/spiral/
 
       - title: "<span class='sidebar-bullet'>Telegram Bot</span>"
-        url: /opensource/r-and-d/telegram-bot/
+        url: /opensource/research-and-dev/telegram-bot/
 
 # (4) VIRTUALIZATION
 virtualization_sidebar:
@@ -78,15 +75,14 @@ virtualization_sidebar:
 
       # (4.1) VIRTUALIZATION > DOCKER
       - title: "<span class='sidebar-label'>Docker</span>"
-        url: ""
 
-      - title: "<span class='sidebar-bullet'>Java Box</span>"
+      - title: "<span class='sidebar-bullet'>Java-Box</span>"
         url: /virtualization/docker/java-box/
 
-      - title: "<span class='sidebar-bullet'>Spring Box</span>"
+      - title: "<span class='sidebar-bullet'>Spring-Box</span>"
         url: /virtualization/docker/spring-box/
 
-      - title: "<span class='sidebar-bullet'>Oracle WebLogic Box</span>"
+      - title: "<span class='sidebar-bullet'>Oracle WebLogic-Box</span>"
         url: /virtualization/docker/oracle-weblogic-box/
 
 # (5) PRODUCTS
@@ -98,7 +94,6 @@ products_sidebar:
 
     # (5.1) PRODUCTS > REST API
       - title: "<span class='sidebar-label'>REST API</span>"
-        url: ""
 
       - title: "<span class='sidebar-bullet'>CRM Rest</span>"
         url: /products/rest-apis/crm-rest/
@@ -108,7 +103,6 @@ products_sidebar:
 
     # (5.2) PRODUCTS > AI AGENTS
       - title: "<span class='sidebar-label'>AI Agents</span>"
-        url: ""
 
       - title: "<span class='sidebar-bullet'>CRM AI</span>"
         url: /products/ai-agents/crm-ai/
@@ -125,14 +119,15 @@ publications_sidebar:
 
     # (6.1) PUBLICATIONS > IT TECHNICAL GUIDES
       - title: "<span class='sidebar-label'>IT Technical Guides</span>"
-        url: ""
 
       - title: "<span class='sidebar-bullet'>Shell aliases for efficiency</span>"
         url: /publications/it/shell-aliases-for-efficiency/
 
     # (6.2) PUBLICATIONS > TRAVEL STORIES
       - title: "<span class='sidebar-label'>Travel Stories</span>"
-        url: ""
+
+      - title: "<span class='sidebar-bullet'>Spain</span>"
+        url: /publications/travel-stories/spain/
 
       - title: "<span class='sidebar-bullet'>Sri Lanka</span>"
         url: /publications/travel-stories/sri-lanka/

@@ -51,3 +51,8 @@ footer_text: "Feel free to check out my profiles below or reach out directly via
 # social media usernames (do not include the full url or @ symbol, just the raw username)
 github:
   username: "zappee"
+
+# kramdown configuration to generate glossary properly
+markdown: kramdown
+kramdown:
+  toc_levels: 3..3

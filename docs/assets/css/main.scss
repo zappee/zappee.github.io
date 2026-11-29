@@ -2,24 +2,13 @@
 # this two lines of triple-dashes tell Jekyll to process this file
 ---
 
-/* assets/css/main.scss */
-
 /* automatically loads all original layout rules, fonts, and structures */
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
 
-/* light mode colors, defaults */
-:root {
-  --sidebar-label-color: #0277BD;
-}
-
-/* dark mode colors overrides */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --sidebar-label-color: #0277BD;
-  }
-}
-
+/* ==========================================================================
+   OVERWRITE ORIGINAL STYLES
+   ========================================================================== */
 @include breakpoint($large) {
   /* center the author avatar container and layout elements */
   .author__avatar {
@@ -49,7 +38,18 @@
   }
 }
 
-/* smaller text used in Jekyll headers */
+
+/* ==========================================================================
+   SPLIT HEADING LAYOUTS
+   ========================================================================== */
+.heading-right {
+  float: right;
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   TEXT STYLES
+   ========================================================================== */
 .smaller-text {
   .page__content p {
     font-size: 0.8rem;
@@ -74,13 +74,6 @@
   }
 }
 
-/* split heading layouts */
-.heading-right {
-  float: right;
-  font-weight: bold;
-}
-
-/* text styles */
 .right-aligned-text {
   float: right;
   font-weight: normal;
@@ -90,7 +83,9 @@
   font-weight: normal;
 }
 
-/* sidebar styles */
+/* ==========================================================================
+   SIDEBAR STYLES
+   ========================================================================== */
 .sidebar-label {
   color: var(--sidebar-label-color);
   font-size: 1em;
@@ -109,7 +104,9 @@
   padding-right: 0.2rem;
 }
 
-/* GitHub chart */
+/* ==========================================================================
+   GITHUB CHART
+   ========================================================================== */
 .github-chart-container {
   display: block;
   margin: 0 auto;
@@ -132,3 +129,264 @@
   text-align: center;
   display: block;
 }
+
+/* ==========================================================================
+   TABLE OF CONTENT STYLE
+   ========================================================================== */
+#markdown-toc a {
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+#markdown-toc a:hover {
+  text-decoration: underline !important;
+}
+
+.custom-toc-title {
+  font-size: 22px !important;
+  padding-bottom: 0px !important;
+  border-bottom: none !important;
+}
+
+.custom-toc-list {
+  list-style-type: none !important;
+  padding-left: 25px !important;
+}
+
+/* ==========================================================================
+   IMAGE
+   ========================================================================== */
+.centered-image {
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   ICONS
+   ========================================================================== */
+/* skill icons */
+.skills-container {
+  display: inline-block;
+  margin-bottom: -7px;
+  text-align: center;
+  margin-top: -10px;
+}
+
+.skill-icon {
+  margin-right: 5px;
+  margin-bottom: 7px;
+  width: 40px;
+  height: 40px;
+}
+
+/* icons for links */
+.src-link, .src-link:visited, .docker-link, .docker-link:visited {
+  color: black;
+}
+
+.src-link::before, .docker-link::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  margin-right: 0.25em;
+  vertical-align: -0.2em;
+  background: no-repeat center / contain;
+}
+
+.src-link::before {
+  background-image: url("/assets/images/icons/icon-code.png");
+}
+
+.docker-link::before {
+  background-image: url("/assets/images/icons/logo-docker.png");
+}
+
+/* ==========================================================================
+   VIDEO THUMBNAIL RESPONSIVE GRID LAYOUT
+   ========================================================================== */
+div.video-row-container[class*="video-row-container"] {
+  display: flex !important;
+  gap: 25px !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  width: 100% !important;
+  padding: 12px 0px !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+a.video-thumbnail-card[class*="video-thumbnail-card"] {
+  display: inline-block !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+  color: inherit !important;
+  font-family: sans-serif !important;
+  flex: 1 1 0 !important;
+  max-width: calc(25% - 12px) !important;
+}
+
+div.video-thumbnail-container {
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 720 / 1280 !important;
+  background-color: #000 !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2) !important;
+}
+
+img.video-thumbnail-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+.video-thumbnail-overlay {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.6) 100%) !important;
+}
+
+.video-thumbnail-play-btn {
+  position: absolute !important;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) !important;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3) !important;
+  transition: transform 0.2s ease, background-color 0.2s ease !important;
+}
+
+.video-thumbnail-play-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: #ff0000;
+  margin-left: 2px;
+}
+
+.video-thumbnail-info {
+  position: absolute !important;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px !important;
+  color: #fff !important;
+}
+
+.video-thumbnail-title {
+  margin: 0 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  line-height: 1.3 !important;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.8) !important;
+}
+
+.video-thumbnail-card:hover .video-thumbnail-play-btn {
+  transform: translate(-50%, -50%) scale(1.1) !important;
+  background: #ffffff !important;
+}
+
+/* mobile screens, smaller than 768px */
+@media screen and (max-width: 767px) {
+  a.video-thumbnail-card {
+    flex: 0 0 140px !important;
+    max-width: 140px !important;
+  }
+
+  div.video-thumbnail-container {
+    border-radius: 6px !important;
+  }
+
+  .video-thumbnail-title {
+    font-size: 9.5px !important;
+    line-height: 1.15 !important;
+  }
+
+  .video-thumbnail-play-btn {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .video-thumbnail-play-btn svg {
+    width: 16px !important;
+    height: 16px !important;
+  }
+}
+
+/* ==========================================================================
+   TABLE
+   ========================================================================== */
+table {
+  width: 80% !important;
+  max-width: 80% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  display: table !important;
+  margin-top: -15px;
+  margin-bottom: 15px;
+}
+
+table th {
+  background-color: #BBDEFB !important;
+}
+
+/* ==========================================================================
+   COLOR RECTANGLE IN THE HEADER
+   ========================================================================== */
+.rect-space {
+  display: inline-block;
+  width: 12px;
+  height: 15px;
+  margin-bottom: -2px;
+  vertical-align: baseline;
+  object-fit: fill;
+}
+
+/* inside the 'Table of Contents' Links */
+a:hover .rect-space {
+  text-decoration: none !important;
+  border-bottom: 1px solid currentColor;
+}
+
+/* inside the 'Main Page' headings */
+h3 .rect-space {
+  width: 16px;
+  height: 20px;
+  margin-bottom: -3px;
+}
+
+/* mobile sizes */
+@media (max-width: 768px) {
+  .rect-space {
+    width: 10px;
+    height: 12px;
+    margin-bottom: -1px;
+  }
+
+  h3 .rect-space {
+    width: 11px;
+    height: 14px;
+    margin-bottom: -2px;
+  }
+}
+
+.color-base    { content: url("/assets/images/icons/box-base.png"); }
+.color-core    { content: url("/assets/images/icons/box-core.png"); }
+.color-infra   { content: url("/assets/images/icons/box-infra.png"); }
+.color-app     { content: url("/assets/images/icons/box-app.png"); }
+.color-monitor { content: url("/assets/images/icons/box-monitor.png"); }

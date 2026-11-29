@@ -21,12 +21,12 @@ sidebar:
 
 ### 1) Overview
 
-The **FIPS-Checker** repository is a specialized Java-based web utility designed to verify if Federal Information Processing Standards (FIPS) mode is actively running on an application server.
+The **FIPS Checker** repository is a specialized Java-based web utility designed to verify if Federal Information Processing Standards (FIPS) mode is actively running on an application server.
 
 Federal Information Processing Standards (FIPS 140-2) are US government security standards that specify the security requirements for cryptographic modules.
 Organizations handling sensitive or government data must ensure their environments run in compliance with these standards.
-Enabling FIPS mode on an application server - such as Oracle WenLogic - involves configuring specific cryptographic providers like RSA JCE and RSA JSSE.
-Because these configurations are complex, the fips-checker application functions as a diagnostic tool to easily check, confirm, and audit whether the server's runtime environment is successfully operating in FIPS mode.
+Enabling FIPS mode on an application server - such as Oracle WebLogic - involves configuring specific cryptographic providers like RSA JCE and RSA JSSE.
+Because these configurations are complex, the _FIPS Checker_ application functions as a diagnostic tool to easily check, confirm, and audit whether the server's runtime environment is successfully operating in FIPS mode.
 
 ### 2. Technical Stack
 
@@ -40,8 +40,8 @@ As a standard Maven-based Java web application, the general deployment lifecycle
 1. Clone the project code to your local machine or build server.
 2. Use Maven to package the application. This compiles the Java classes and generates a deployable .war file:
 
-   ```
-   mvn clean package
+   ```console
+   $ mvn clean package
    ```
 3. Deploy the generated WAR file to your server environment.
 

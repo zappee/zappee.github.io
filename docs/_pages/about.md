@@ -14,8 +14,10 @@ classes: "wide smaller-text"
 
 I am a forward-thinking _Full-Stack Software Engineer 🧩_ specialized in building high-performance enterprise applications with modern technologies,
 Angular front-ends 🛡️, Java microservices ☕, AI-Agents 🧬 deployed inside containerized environments.
-In my daily work, I treat AI agents as my virtual teammate, which helps me to deliver rock-solid solutions ahead of schedule.
-Combining my strong technical background and sharp analytical mindset with a passion for finance and technical writing makes me a highly valuable asset to any team.
+
+In my daily work, I treat AI agents as virtual teammates. They are clever, fast, and efficient, helping me deliver rock-solid solutions ahead of schedule. While they can occasionally hallucinate or over-explain, I have developed a strong judgment for managing their output, knowing which suggestions to run with and which to filter out.
+
+Combining my strong technical background and sharp analytical mindset with a passion for finance and technical writing makes me a highly valuable asset to any development team.
 My advanced knowledge of Linux systems and scripting languages allows me to collaborate seamlessly with infrastructure and operations teams.
 
 
@@ -26,20 +28,64 @@ My advanced knowledge of Linux systems and scripting languages allows me to coll
 
 ## Technical Skills
 
-* Back-end Development: Java ecosystems, core libraries, enterprise frameworks, and REST API design
-* Front-end Development: Angular, JavaScript, HTML, and CSS
-* Scripting: Unix Bash, and automated shell scripting
-* Cloud & Virtualization: AWS cloud solutions, Docker containerization, and microservices deployment
-* Messaging & Integration: Apache Kafka, JMS, Oracle WebLogic, and event-driven architectures
-* Database Engineering: Logical / physical database design using PostgreSQL, Oracle, and SQL Server
-* Software Architecture: Enterprise middlewares, microservice architecture, and design patterns
-* AI Systems: AI-assisted software engineering and building autonomous AI agents
-* DevOps & CI/CD: End-to-end CI/CD pipeline automation, infrastructure as code, automated code quality gates, vulnerability scanning
-* Technical Writing & Architecture Design: Translating complex software structures into clear, actionable guides, data reports, and visual blueprints
-* Operations: Production deployment, system configurations, Tier-3 support for business-critical applications
-* Systems Analysis & Delivery: Functional design, data structures, and end-to-end application ownership from sketch to deployment
-* Institutional Environments: Familiarity with the European Commission's technical environment, IT tools, and security standards
-* Agile Frameworks: Scrum and Kanban methodologies, agile sprint tracking with Jira
+* _Back-end Development:_ Java ecosystems, core libraries, enterprise frameworks, and REST API design
+* _Front-end Development:_ Angular, JavaScript, HTML, and CSS
+* _Scripting:_ Unix Bash, Vim, and automated shell scripting
+* _Cloud & Virtualization:_ AWS cloud solutions, Docker containerization, and microservices deployment
+* _Messaging & Integration:_ Apache Kafka, JMS, Oracle WebLogic, and event-driven architectures
+* _Database Engineering:_ Logical / physical database design using PostgreSQL, Oracle, and SQL Server
+* _Software Architecture:_ Enterprise middlewares, microservice architecture, and design patterns
+* _AI Systems:_ AI-assisted software engineering and building autonomous AI agents
+* _DevOps & CI/CD:_ End-to-end CI/CD pipeline automation, infrastructure as code, automated code quality gates, vulnerability scanning
+* _Technical Writing & Architecture Design:_ Translating complex software structures into clear, actionable guides, data reports, and visual blueprints
+* _Operations:_ Production deployment, system configurations, Tier-3 support for business-critical applications
+* _Systems Analysis & Delivery:_ Functional design, data structures, and end-to-end application ownership from sketch to deployment
+* _Institutional Environments:_ Familiarity with the European Commission's technical environment, IT tools, and security standards
+* _Agile Frameworks:_ Scrum and Kanban methodologies, agile sprint tracking with Jira
+
+    <div class="skills-container">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=ai&theme=light" title="AI" alt="AI">
+      <img class="skill-icon" src="/assets/images/icons/logo-tomcat.png" title="Apache Tomcat" alt="Apache Tomcat">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=angular&theme=light" title="Angular" alt="Angular">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=aws&theme=light" title="AWS" alt="AWS">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=bash&theme=light" title="Bash" alt="Bash">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=docker&theme=light" title="Docker" alt="Docker">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=git&theme=light" title="Git" alt="Git">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=github&theme=light" title="GitHub" alt="GitHub">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=gradle&theme=light" title="Gradle" alt="Gradle">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=grafana&theme=light" title="Grafana" alt="Grafana">
+      <img class="skill-icon" src="/assets/images/icons/logo-hashicorp-consul.png" title="HashiCorp Consul" alt="HashiCorp Consul">
+      <img class="skill-icon" src="/assets/images/icons/logo-hashicorp-vault.png" title="HashiCorp Vault" alt="HashiCorp Vault">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=hibernate&theme=light" title="Hibernate" alt="Hibernate">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=html&theme=light" title="HTML, HTML5" alt="HTML, HTML5">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=idea&theme=light" title="IntelliJ IDEA" alt="IntelliJ IDEA">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=java&theme=light" title="Java" alt="Java">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=js&theme=light" title="JavaScript" alt="JavaScript">
+      <img class="skill-icon" src="/assets/images/icons/logo-jira.png" title="Jira" alt="Jira">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=kafka&theme=light" title="Kafka" alt="Kafka">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=linux&theme=light" title="Linux" alt="Linux">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=mint&theme=light" title="Linux Mint" alt="Linux Mint">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=maven&theme=light" title="Maven" alt="Maven">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=mongodb&theme=light" title="MongoDB" alt="MongoDB">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=mysql&theme=light" title="MySQL" alt="MySQL">
+      <img class="skill-icon" src="/assets/images/icons/logo-oracle.png" title="Oracle Database" alt="Oracle Database">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=postgres&theme=light" title="PostgreSQL" alt="PostgreSQL">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=postman&theme=light" title="Postman" alt="Postman">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=prometheus&theme=light" title="Prometheus" alt="Prometheus">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=py&theme=light" title="Python" alt="Python">
+      <img class="skill-icon" src="/assets/images/icons/logo-sonarqube.png" title="SonarQube" alt="SonarQube">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=spring&theme=light" title="Spring" alt="Spring">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=sqlite&theme=light" title="SQLite" alt="SQLite">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=vim&theme=light" title="Vim" alt="Vim">
+      <img class="skill-icon" src="https://skillicons.dev/icons?i=visualstudio&theme=light" title="Visual Studio" alt="Visual Studio">
+    </div>
+
+## Technical Leadership & Management
+
+* _Technical Leadership:_ Guiding developers, mentoring juniors, and helping technical teams stay aligned and focused.
+* _Team & People management:_ Directing cross-functional teams, managing technical professionals, and unblocking development bottlenecks.
+* _Jira ecosystem management:_ Defining clear technical boundaries, and creating actionable task hierarchies for development teams.
+* _Reporting:_ Translating sprint metrics into clear progress reports, delivery velocity charts, and bottleneck analyses for upper management.
 
 
 ## Personal Traits
@@ -51,7 +97,6 @@ My advanced knowledge of Linux systems and scripting languages allows me to coll
 * Work well under pressure
 * Continuous learner
 * Financial domain expertise
-
 
 ## Professional Career
 
