@@ -19,11 +19,7 @@ sidebar:
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=flat)
 
----
-
 {% include buy-me-a-coffee-button.md %}
-
----
 
 ### 1) Overview
 
