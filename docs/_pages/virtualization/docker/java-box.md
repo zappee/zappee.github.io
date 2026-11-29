@@ -19,6 +19,12 @@ sidebar:
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
 
+---
+
+{% include buy-me-a-coffee-button.md %}
+
+---
+
 ### 1) Overview
 
 The Remal **Java-Box** is an open-source development and production platform engineered to simplify the creation, deployment, and monitoring of Java and Spring Boot applications.

@@ -19,6 +19,12 @@ sidebar:
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=flat)
 
+---
+
+{% include buy-me-a-coffee-button.md %}
+
+---
+
 ### 1) Overview
 
 **WebLogic-Box** is a pre-configured, isolated runtime environment designed to simplify Java EE application deployment on Oracle WebLogic Server without requiring complex local installations.
