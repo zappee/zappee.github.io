@@ -396,14 +396,14 @@ h3 .rect-space {
    BUY ME A COFFEE BUTTON
    ========================================================================== */
 .bmc-button {
-  height: 60px !important;
-  width: 217px !important;
+  height: 60px;
+  width: 217px;
   transition: all 0.2s ease;
 }
 
 @media (max-width: 600px) {
   .bmc-button {
-    height: 45px !important;
+    height: 5px;
     width: auto;
   }
 }
