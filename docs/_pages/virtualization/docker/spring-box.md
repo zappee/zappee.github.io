@@ -17,9 +17,9 @@ sidebar:
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/spring-box){: target="_blank" rel="noopener" } ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
-
 {% include buy-me-a-coffee-button.md %}
+
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=for-the-badge)
 
 ## Table of Contents
 {: .custom-toc-title}
