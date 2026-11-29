@@ -11,13 +11,14 @@ sidebar:
 
 ## 🐧 Shrinkit - Image and Video optimizer
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/shrinkit?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/shrinkit)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/shrinkit)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/shrinkit)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/shrinkit/) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/shrinkit?style=flat)
+{% include buy-me-a-coffee-button.md %}
 
 ### 1) Overview
 
