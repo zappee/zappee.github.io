@@ -7,7 +7,7 @@ Welcome to the repository for my personal website and portfolio, hosted globally
 
 ### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/zappee.github.io/) ⭐⭐
 
-### 🌓 How to set image background
+### 1) 🌓 How to set image background
 #### How to set an image background color that works with both light and dark browser themes:
 
 | Color Name | Hex Code | Why It Works for Both Themes |
@@ -22,7 +22,23 @@ Welcome to the repository for my personal website and portfolio, hosted globally
 2. Go to the top menu and click Select > Modify > Smooth....
 3. Enter a Sample Radius (e.g., 15 pixels) and click OK.
 
+### 2) 🧋 How to add the `Buy a coffee` button
+Website:
+* https://studio.buymeacoffee.com
 
-### 🤝 Contributing
+Page configuration: 
+  * What are you creating: `Open-Source Contributor`
+  * About me:
+   ```bash
+   👋 Hey there! I’m Arnold, an independent Software Engineer 💻
+
+   If the projects I share on my website and GitHub have helped you out or inspired your work, consider buying me a coffee! ☕🚀
+
+   Your support fuels late-night coding, new AI experiments, and more clear, actionable articles for the developer community. Thanks for stopping by! 🙌✨
+   ```
+
+### 3) 🤝 Contributing
+
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 Contributions, feature requests, and bug reports are always welcome! For more information, please visit my [homepage](https://zappee.github.io).
