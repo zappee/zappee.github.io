@@ -5,7 +5,7 @@ All notable changes to this project are documented in this file.
 ## [0.3.1] - dd/mm/2027
 
 ### Changed
-* Add `Buy me a coffee` buttons
+* Add `Buy me a coffee` buttons.
 
 ## [0.3.0] - 29/11/2026
 
