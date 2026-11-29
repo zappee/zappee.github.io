@@ -11,6 +11,7 @@ sidebar:
 
 ## ☁️ Containerized WebLogic Environment
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/weblogic-box)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/weblogic-box)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/weblogic-box)
@@ -18,8 +19,6 @@ sidebar:
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/weblogic-box/) ⭐⭐
 
 {% include buy-me-a-coffee-button.md %}
-
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/weblogic-box?style=for-the-badge)
 
 ### 1) Overview
 

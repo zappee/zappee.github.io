@@ -11,6 +11,7 @@ sidebar:
 
 ## ☁️ Spring Box: Ultimate Spring Boot Runner
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/spring-box)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/spring-box)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/spring-box)
@@ -18,8 +19,6 @@ sidebar:
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/spring-box){: target="_blank" rel="noopener" } ⭐⭐
 
 {% include buy-me-a-coffee-button.md %}
-
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/spring-box?style=for-the-badge)
 
 ## Table of Contents
 {: .custom-toc-title}
