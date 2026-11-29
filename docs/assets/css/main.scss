@@ -390,3 +390,20 @@ h3 .rect-space {
 .color-infra   { content: url("/assets/images/icons/box-infra.png"); }
 .color-app     { content: url("/assets/images/icons/box-app.png"); }
 .color-monitor { content: url("/assets/images/icons/box-monitor.png"); }
+
+
+/* ==========================================================================
+   BUY ME A COFFEE BUTTON
+   ========================================================================== */
+.bmc-button {
+  height: 60px !important;
+  width: 217px !important;
+  transition: all 0.2s ease;
+}
+
+@media (max-width: 600px) {
+  .bmc-button {
+    height: 45px !important;
+    width: auto;
+  }
+}
