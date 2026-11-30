@@ -16,7 +16,7 @@ sidebar:
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/weblogic-box)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/weblogic-box)
 
-#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/weblogic-box/) ⭐⭐
+#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/weblogic-box){: target="_blank" rel="noopener" } ⭐⭐
 
 {% include buy-me-a-coffee-button.md %}
 

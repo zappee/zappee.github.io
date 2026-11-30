@@ -16,7 +16,7 @@ sidebar:
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/web-scraper)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/web-scraper)
 
-#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/web-scraper/) ⭐⭐
+#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/web-scraper){: target="_blank" rel="noopener" } ⭐⭐
 
 {% include buy-me-a-coffee-button.md %}
 

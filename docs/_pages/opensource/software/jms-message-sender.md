@@ -16,7 +16,7 @@ sidebar:
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/jms-message-sender)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/jms-message-sender)
 
-#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/jms-message-sender/) ⭐⭐
+#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/jms-message-sender){: target="_blank" rel="noopener" } ⭐⭐
 
 {% include buy-me-a-coffee-button.md %}
 
