@@ -14,6 +14,10 @@ sidebar:
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/spiral)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/spiral)
 
+#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/spiral){: target="_blank" rel="noopener" } ⭐⭐
+
+{% include buy-me-a-coffee-button.md %}
+
 ### 1) Overview
 A flexible, dictionary-driven Java utility designed to map and print strings into multi-dimensional matrix layouts.
 Unlike static matrix printers, this project uses customizable tracking dictionaries to control the precise layout sequence, supporting frame, clockwise, and snake-like patterns.
