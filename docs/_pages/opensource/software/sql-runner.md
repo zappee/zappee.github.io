@@ -11,13 +11,14 @@ sidebar:
 
 ## 🐧 SQL Runner
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/sql-runner?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/sql-runner)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/sql-runner)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/sql-runner)
 
-#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/sql-runner/) ⭐⭐
+#### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/sql-runner){: target="_blank" rel="noopener" } ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/sql-runner?style=flat)
+{% include buy-me-a-coffee-button.md %}
 
 ### 1) Overview
 **SQL-Runner** is a lightweight, cross-platform command-line (CLI) utility written in Java.
