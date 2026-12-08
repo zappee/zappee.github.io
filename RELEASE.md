@@ -2,12 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
-## [0.3.1] - dd/mm/2027
+## [0.3.1] - 08/Dec/2027
 
 ### Changed
 * Add `Buy me a coffee` buttons.
+* Add `Spring Box Integration Quick Start` guide
 
-## [0.3.0] - 29/11/2026
+## [0.3.0] - 29/Nov/2026
 
 ### Changed
 * **`Home` section:** Complete.
