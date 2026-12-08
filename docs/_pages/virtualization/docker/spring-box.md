@@ -49,7 +49,7 @@ To enable *Spring Box* features in your Java project, apply this minimal Spring 
 * Automatic registration with the Service Registry.
 * Hazelcast enabled for Spring Boot application.
 
-##### 2.2.1) Enable HTTPS for embedded Tomcat
+##### 2.1.1) Enable HTTPS for embedded Tomcat
 ```properties
 # embedded web server
 server.port=8443
@@ -62,7 +62,7 @@ spring.ssl.bundle.jks.web-server.keystore.password=changeit
 spring.ssl.bundle.jks.web-server.keystore.type=PKCS12
 ```
 
-##### 2.2.2) Log configuration
+##### 2.1.2) Log configuration
 ```properties
 # log configuration
 logging.file.name=/logs/@project.name@.log
@@ -71,7 +71,7 @@ logging.level.org.springframework.web=WARN
 logging.level.com.remal=DEBUG
 ```
 
-##### 2.2.3) Enable Spring Boot health check endpoints
+##### 2.1.3) Enable Spring Boot health check endpoints
 ```xml
 <dependency>
     <groupId>org.springframework.boot</groupId>
@@ -79,7 +79,7 @@ logging.level.com.remal=DEBUG
 </dependency>
 ```
 
-##### 2.2.4) Automatic service registration with HashiCorp Consul
+##### 2.1.4) Automatic service registration with HashiCorp Consul
 * pom.xml
   ```xml
   <dependency>
