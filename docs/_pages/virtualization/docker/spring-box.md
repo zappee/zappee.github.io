@@ -378,7 +378,7 @@ Here is a typical `springbox-openjdk-runner` container configuration.
 Don't worry, we will break down the entire Docker Compose setup in the next section.
 ```yaml
 hello-service-1:
-    image: springbox-openjdk-25-runner:0.8.0
+    image: springbox-openjdk-25-runner:0.8.2
     container_name: hello-service-1.${DOMAIN_NAME}
     hostname: hello-service-1.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -510,7 +510,7 @@ _Because this image runs both the Java application and the database server insid
 Here is a typical `springbox-openjdk-postgres-runner` container configuration:
 ```yaml
 hello-service-1:
-    image: springbox-openjdk-25-postgres-runner:0.8.0
+    image: springbox-openjdk-25-postgres-runner:0.8.2
     container_name: hello-service-1.${DOMAIN_NAME}
     hostname: hello-service-1.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -634,7 +634,7 @@ _Orchestrate your Docker container dependencies accordingly using `entrypoint: [
 Here is a typical `springbox-hashicorp-consul` container configuration:
 ```yaml
 consul:
-    image: springbox-hashicorp-consul:0.8.0
+    image: springbox-hashicorp-consul:0.8.2
     container_name: consul.${DOMAIN_NAME}
     hostname: consul.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -695,7 +695,7 @@ Consul manages where services are and how they talk to each other, while Vault m
 Here is a typical `springbox-vault` container configuration:
 ```yaml
 vault:
-    image: springbox-vault:0.8.0
+    image: springbox-vault:0.8.2
     container_name: vault.${DOMAIN_NAME}
     hostname: vault.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -759,7 +759,7 @@ In microservices architectures like Spring Box, it acts as a fast, scalable data
 Here is a typical multi-container configuration for a `springbox-hazelcast` cluster:
 ```yaml
 hazelcast-1:
-    image: springbox-hazelcast:0.8.0
+    image: springbox-hazelcast:0.8.2
     container_name: hazelcast-1.${DOMAIN_NAME}
     hostname: hazelcast-1.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -777,7 +777,7 @@ hazelcast-1:
         - springbox-net
 
 hazelcast-2:
-    image: springbox-hazelcast:0.8.0
+    image: springbox-hazelcast:0.8.2
     container_name: hazelcast-2.${DOMAIN_NAME}
     hostname: hazelcast-2.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "pki.${DOMAIN_NAME}"]
@@ -798,7 +798,7 @@ hazelcast-2:
 This is how to configure a Java Runner container so that the Spring Boot application uses the Hazelcast cache grid:
 ```yaml
 counter-service-1:
-    image: springbox-openjdk-25-runner:0.8.0
+    image: springbox-openjdk-25-runner:0.8.2
     container_name: counter-service-1.${DOMAIN_NAME}
     hostname: counter-service-1.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -864,7 +864,7 @@ It acts as the internal trust store and manages the X.509 Public Key Infrastruct
 Here is a typical Docker Compose configuration:
 ```yaml
 pki:
-    image: springbox-private-ca:0.8.0
+    image: springbox-private-ca:0.8.2
     container_name: pki.${DOMAIN_NAME}
     hostname: pki.${DOMAIN_NAME}
     ports:
@@ -965,7 +965,7 @@ In the _Spring Box_ ecosystem, it serves as a dedicated runtime environment for 
 Here is a typical Docker Compose configuration:
 ```yaml
 tomcat:
-  image: springbox-tomcat-10:0.8.0
+  image: springbox-tomcat-10:0.8.2
   container_name: tomcat.${DOMAIN_NAME}
   hostname: tomcat.${DOMAIN_NAME}
   ports:
@@ -1019,7 +1019,7 @@ Prometheus plays an important role in the Spring Boot ecosystem, helping teams m
 Here is a typical Docker Compose configuration:
 ```yaml
 prometheus:
-  image: springbox-prometheus:0.8.0
+  image: springbox-prometheus:0.8.2
   container_name: prometheus.${DOMAIN_NAME}
   hostname: prometheus.${DOMAIN_NAME}
   entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -1096,7 +1096,7 @@ In Spring Box, Grafana acts as the visual monitoring layer, giving you instant i
 Here is a typical Docker Compose configuration:
 ```yaml
 grafana:
-    image: springbox-grafana:0.8.0
+    image: springbox-grafana:0.8.2
     container_name: grafana.${DOMAIN_NAME}
     hostname: grafana.${DOMAIN_NAME}
     entrypoint: ["/wait-for-container.sh", "consul.${DOMAIN_NAME}"]
@@ -1210,23 +1210,23 @@ To keep image sizes under control, you can build Spring Box images in two differ
 
    | IMAGE | DISK USAGE | CONTENT SIZE |
    | :--- | ---: | ---: |
-   | `springbox-base:0.8.0` | 35.6MB | 10.6MB |
-   | `springbox-grafana:0.8.0` | 3.42GB | 906MB |
-   | `springbox-hashicorp-consul:0.8.0` | 838MB | 263MB |
-   | `springbox-hashicorp-vault:0.8.0` | 762MB | 202MB |
-   | `springbox-hazelcast:0.8.0` | 615MB | 220MB |
-   | `springbox-openjdk-11:0.8.0` | 443MB | 151MB |
-   | `springbox-openjdk-17:0.8.0` | 477MB | 160MB |
-   | `springbox-openjdk-21-omni-runner:0.8.0` | 597MB | 200MB |
-   | `springbox-openjdk-21-postgres-runner:0.8.0` | 572MB | 191MB |
-   | `springbox-openjdk-21-runner:0.8.0` | 516MB | 174MB |
-   | `springbox-openjdk-21:0.8.0` | 516MB | 174MB |
-   | `springbox-openjdk-25-postgres-runner:0.8.0` | 636MB | 210MB |
-   | `springbox-openjdk-25-runner:0.8.0` | 581MB | 193MB |
-   | `springbox-openjdk-25:0.8.0`  | 581MB | 193MB |
-   | `springbox-private-ca:0.8.0` | 477MB | 161MB |
-   | `springbox-prometheus:0.8.0` | 420MB | 126MB |
-   | `springbox-tomcat-10:0.8.0` | 473MB | 165MB |
+   | `springbox-base:0.8.2` | 35.6MB | 10.6MB |
+   | `springbox-grafana:0.8.2` | 3.42GB | 906MB |
+   | `springbox-hashicorp-consul:0.8.2` | 838MB | 263MB |
+   | `springbox-hashicorp-vault:0.8.2` | 762MB | 202MB |
+   | `springbox-hazelcast:0.8.2` | 615MB | 220MB |
+   | `springbox-openjdk-11:0.8.2` | 443MB | 151MB |
+   | `springbox-openjdk-17:0.8.2` | 477MB | 160MB |
+   | `springbox-openjdk-21-omni-runner:0.8.2` | 597MB | 200MB |
+   | `springbox-openjdk-21-postgres-runner:0.8.2` | 572MB | 191MB |
+   | `springbox-openjdk-21-runner:0.8.2` | 516MB | 174MB |
+   | `springbox-openjdk-21:0.8.2` | 516MB | 174MB |
+   | `springbox-openjdk-25-postgres-runner:0.8.2` | 636MB | 210MB |
+   | `springbox-openjdk-25-runner:0.8.2` | 581MB | 193MB |
+   | `springbox-openjdk-25:0.8.2`  | 581MB | 193MB |
+   | `springbox-private-ca:0.8.2` | 477MB | 161MB |
+   | `springbox-prometheus:0.8.2` | 420MB | 126MB |
+   | `springbox-tomcat-10:0.8.2` | 473MB | 165MB |
 
 💡 _**Note:**_
 _The project's main build script is [sb.sh](https://github.com/zappee/spring-box/blob/main/sb.sh){: .src-link target="_blank" rel="noopener" }._
