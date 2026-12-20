@@ -126,6 +126,10 @@ publications_sidebar:
     # (6.2) PUBLICATIONS > TRAVEL STORIES
       - title: "<span class='sidebar-label'>Travel Stories</span>"
 
+      - title: "<span class='sidebar-bullet'>Denmark</span>"
+        url: /publications/travel-stories/benmark/
+
+
       - title: "<span class='sidebar-bullet'>Spain</span>"
         url: /publications/travel-stories/spain/
 
